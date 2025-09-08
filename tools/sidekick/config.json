@@ -1,0 +1,65 @@
+{
+    "project": "Content Factory",
+    "plugins": [
+        {
+            "id": "library",
+            "title": "Block Library",
+            "environments": [
+                "edit"
+            ],
+            "isPalette": true,
+            "paletteRect": "top: 50px; bottom: 210px; left: 20px; height: calc(18vh - 69px); width: 800px;",
+            "url": "/tools/sidekick/library.html",
+            "includePaths": [
+                "**/*.docx"
+            ],
+            "passConfig": true
+        },
+        {
+            "id": "assets-library",
+            "title": "AEM Assets",
+            "environments": [
+                "edit"
+            ],
+            "isPalette": true,
+            "paletteRect": "top: 68px; bottom: 20px; left: 20px; height: 76px; width: 768px;",
+            "url": "https://experience.adobe.com/solutions/CQ-assets-selectors/static-assets/resources/franklin/asset-selector.html",
+            "includePaths": [
+                "**/*.docx"
+            ],
+            "passConfig": true,
+            "rail": false
+        },
+        {
+            "id": "widgets",
+            "title": "Widgets",
+            "isContainer": true
+        },
+        {
+            "id": "eds",
+            "containerId": "widgets",
+            "title": "EDS Tutorial",
+            "environments": [
+                "edit",
+                "dev",
+                "preview",
+                "live"
+            ],
+            "url": "https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/edge-delivery/overview.html",
+            "passReferrer": true
+        },
+        {
+            "id": "adobe",
+            "containerId": "widgets",
+            "title": "Adobe",
+            "environments": [
+                "edit",
+                "dev",
+                "preview",
+                "live"
+            ],
+            "url": "https://www.adobe.com/home",
+            "passReferrer": true
+        }
+    ]
+}
